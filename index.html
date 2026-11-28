@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Teman Ibadah: Salat, Dzikir, dan Juz Amma</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef8fb;--card:#fff;--ink:#16324a;--mute:#4b6478;--pri:#1f7a8c;--pri-ink:#fff;--sun:#ffc93c;--sun-ink:#4a3600;--ok:#2e9d5b;--bad:#d1495b;--line:#c9e2ea;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1f2b;--card:#16303f;--ink:#e8f4f8;--mute:#9db8c6;--pri:#4cc0d4;--pri-ink:#07252d;--sun:#ffd25e;--sun-ink:#3a2b00;--ok:#5fd08a;--bad:#ff8794;--line:#2a4a5c}}
+:root[data-theme="dark"]{--bg:#0e1f2b;--card:#16303f;--ink:#e8f4f8;--mute:#9db8c6;--pri:#4cc0d4;--pri-ink:#07252d;--sun:#ffd25e;--sun-ink:#3a2b00;--ok:#5fd08a;--bad:#ff8794;--line:#2a4a5c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.55 "Baloo 2",system-ui,"Segoe UI",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:16px}
+h1{font-size:30px;line-height:1.15;margin:8px 0 4px}h2{font-size:22px;margin:0 0 8px}h3{margin:0 0 4px;font-size:18px}
+p{margin:0 0 10px;max-width:62ch}
+.sub{color:var(--mute)}
+nav{display:flex;gap:8px;overflow-x:auto;padding:8px 0 12px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+nav button{flex:none;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;font:inherit;cursor:pointer;min-height:44px}
+nav button[aria-selected=true]{background:var(--pri);color:var(--pri-ink);border-color:var(--pri)}
+button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:18px;margin:0 0 14px}
+.btn{border:0;background:var(--pri);color:var(--pri-ink);border-radius:16px;padding:10px 20px;font:700 17px "Baloo 2",system-ui,sans-serif;cursor:pointer;min-height:48px}
+.btn.alt{background:var(--sun);color:var(--sun-ink)}.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.big{font-size:56px;line-height:1.1}
+.ar{font:400 30px/2 Amiri,"Traditional Arabic",serif;direction:rtl;text-align:right}
+.why{border-left:6px solid var(--sun);padding:6px 12px;margin:10px 0;background:color-mix(in srgb,var(--sun) 16%,transparent);border-radius:0 12px 12px 0}
+.dalil{font-size:15px;color:var(--mute)}
+.bar{height:14px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);transition:width .3s}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:18px;padding:14px;text-align:left;font:inherit;cursor:pointer;min-height:64px}
+.tile[aria-pressed=true]{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 14%,var(--card))}
+.ayat{display:block;width:100%;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:8px 14px;margin:0 0 8px;cursor:pointer;font:inherit;text-align:left}
+.ayat .t{display:none;color:var(--mute);font-size:15px}.ayat[aria-expanded=true] .t{display:block}.ayat[aria-expanded=true]{border-color:var(--ok)}
+.tasbih{width:200px;height:200px;border-radius:50%;border:0;background:var(--pri);color:var(--pri-ink);font:700 64px "Baloo 2",sans-serif;cursor:pointer;box-shadow:0 8px 0 color-mix(in srgb,var(--pri) 55%,#000)}
+.tasbih:active{transform:translateY(5px);box-shadow:0 3px 0 color-mix(in srgb,var(--pri) 55%,#000)}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:10px 14px;font:inherit;cursor:pointer}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 20%,var(--card))}.opt.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 18%,var(--card))}
+.note{font-size:14px;color:var(--mute)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>🌙 Teman Ibadah</h1>
+<p class="sub">Belajar salat, dzikir, dan Juz Amma sambil bermain. Ketuk, geser, dan jawab kuis!</p>
+<nav role="tablist" id="nav"></nav>
+<main id="main"></main>
+<p class="note">Panduan ini alat bantu belajar. Bacaan dan tata cara sebaiknya dicek dan dilatih bersama orang tua atau guru mengaji.</p>
+</div>
+<script>
+const TABS=[["home","🏠 Mulai"],["wudu","💧 Wudu"],["salat","🕌 Salat"],["dzikir","📿 Dzikir"],["juz","📖 Juz Amma"],["kuis","⭐ Kuis"],["sumber","📚 Sumber"]];
+let tab="home",stars=0;
+const WUDU=[["🤲","Niat","Berniat dalam hati ingin berwudu karena Allah."],["🖐️","Cuci telapak tangan","Basuh kedua telapak tangan 3 kali."],["👄","Berkumur","Berkumur 3 kali."],["👃","Hirup air ke hidung","Hirup air ke hidung lalu keluarkan, 3 kali."],["😊","Basuh wajah","Dari dahi sampai dagu, 3 kali."],["💪","Basuh tangan","Tangan kanan lalu kiri sampai siku, 3 kali."],["🧒","Usap kepala","Usap kepala, lalu telinga."],["🦶","Basuh kaki","Kaki kanan lalu kiri sampai mata kaki, 3 kali."],["🤲","Berdoa","Tertib dari awal sampai akhir, lalu berdoa setelah wudu."]];
+const SALAT=[["🧍","Niat","Berniat dalam hati sesuai salat yang akan dikerjakan."],["🙌","Takbiratul ihram","Angkat tangan sambil mengucap “Allahu Akbar”. Mulai salat."],["🧍","Berdiri membaca","Baca doa iftitah, Al-Fatihah, lalu surat pendek."],["🙇","Rukuk","Punggung lurus, baca “Subhana rabbiyal ‘azhim wa bihamdih”."],["🧍","I’tidal","Bangun berdiri, baca “Sami’allahu liman hamidah”."],["🧎","Sujud","Dahi, hidung, dua telapak tangan, lutut, dan jari kaki menyentuh lantai. Baca “Subhana rabbiyal a’la wa bihamdih”."],["🪑","Duduk di antara dua sujud","Duduk tenang, baca “Rabbighfirli”, yang artinya “Ya Tuhanku, ampunilah aku”."],["🧎","Sujud kedua","Sujud lagi seperti yang pertama."],["☝️","Tasyahud akhir","Duduk di rakaat terakhir, baca tasyahud dan selawat."],["👋","Salam","Menoleh ke kanan lalu ke kiri sambil mengucap salam. Salat selesai."]];
+const RAKAAT=[["Subuh",2],["Zuhur",4],["Asar",4],["Magrib",3],["Isya",4]];
+const SURAH=[
+{n:"Al-Ikhlas",no:112,arti:"Ikhlas / Memurnikan",why:"Surat tentang keesaan Allah. Cocok jadi surat pertama yang dihafal.",dalil:"Rasulullah ﷺ menyebut Al-Ikhlas setara sepertiga Al-Qur’an (HR. Bukhari).",ay:[["قُلْ هُوَ اللَّهُ أَحَدٌ","Katakanlah, Dialah Allah, Yang Maha Esa."],["اللَّهُ الصَّمَدُ","Allah tempat meminta segala sesuatu."],["لَمْ يَلِدْ وَلَمْ يُولَدْ","Dia tidak beranak dan tidak diperanakkan."],["وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ","Tidak ada satu pun yang setara dengan-Nya."]]},
+{n:"Al-Falaq",no:113,arti:"Waktu Subuh",why:"Doa meminta perlindungan kepada Allah dari keburukan.",dalil:"Rasulullah ﷺ membaca Al-Ikhlas, Al-Falaq, dan An-Nas sebelum tidur (HR. Bukhari).",ay:[["قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ","Katakanlah, aku berlindung kepada Tuhan yang menguasai subuh."],["مِن شَرِّ مَا خَلَقَ","Dari kejahatan makhluk yang Dia ciptakan."],["وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ","Dan dari kejahatan malam apabila telah gelap gulita."],["وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ","Dan dari kejahatan para penyihir yang meniup pada buhul-buhul."],["وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ","Dan dari kejahatan orang yang dengki apabila ia dengki."]]},
+{n:"An-Nas",no:114,arti:"Manusia",why:"Meminta perlindungan Allah dari bisikan yang mengajak berbuat buruk.",dalil:"Dibaca bersama Al-Ikhlas dan Al-Falaq sebelum tidur (HR. Bukhari).",ay:[["قُلْ أَعُوذُ بِرَبِّ النَّاسِ","Katakanlah, aku berlindung kepada Tuhan manusia."],["مَلِكِ النَّاسِ","Raja manusia."],["إِلَٰهِ النَّاسِ","Sembahan manusia."],["مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ","Dari kejahatan bisikan setan yang bersembunyi."],["الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ","Yang membisikkan kejahatan ke dalam dada manusia."],["مِنَ الْجِنَّةِ وَالنَّاسِ","Dari golongan jin dan manusia."]]},
+{n:"Al-Kautsar",no:108,arti:"Nikmat yang banyak",why:"Surat terpendek. Mengingatkan kita untuk bersyukur dengan salat dan berbagi.",dalil:"Perintah salat dan berkurban ada pada ayat kedua.",ay:[["إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ","Sungguh, Kami telah memberimu nikmat yang banyak."],["فَصَلِّ لِرَبِّكَ وَانْحَرْ","Maka laksanakanlah salat karena Tuhanmu, dan berkurbanlah."],["إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ","Sungguh, orang yang membencimu itulah yang terputus."]]},
+{n:"Al-Asr",no:103,arti:"Masa / Waktu",why:"Mengajarkan agar tidak menyia-nyiakan waktu: beriman, berbuat baik, saling menasihati.",dalil:"Surat ini mengingatkan pentingnya waktu dan amal saleh.",ay:[["وَالْعَصْرِ","Demi masa."],["إِنَّ الْإِنسَانَ لَفِي خُسْرٍ","Sungguh, manusia benar-benar dalam kerugian."],["إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ","Kecuali orang yang beriman, beramal saleh, saling menasihati dalam kebenaran dan kesabaran."]]}];
+const QUIZ=[
+["Gerakan salat yang pertama adalah…",["Takbiratul ihram","Sujud","Salam"],0,"Salat dimulai dengan takbiratul ihram: “Allahu Akbar”."],
+["Salat Magrib berapa rakaat?",["2","3","4"],1,"Subuh 2, Zuhur 4, Asar 4, Magrib 3, Isya 4."],
+["Anggota wudu yang dibasuh setelah wajah adalah…",["Kaki","Tangan sampai siku","Telinga"],1,"Urutannya: wajah, tangan sampai siku, kepala, lalu kaki."],
+["Dzikir setelah salat: Subhanallah dibaca berapa kali?",["10","33","100"],1,"Subhanallah, Alhamdulillah, dan Allahu Akbar masing-masing 33 kali."],
+["Surat apa yang artinya “Manusia”?",["Al-Falaq","An-Nas","Al-Asr"],1,"An-Nas berarti manusia."],
+["Surat Al-Ikhlas mengajarkan tentang…",["Waktu","Keesaan Allah","Hujan"],1,"Al-Ikhlas menegaskan Allah Maha Esa."],
+["Surat terpendek di Juz Amma yang kita pelajari?",["Al-Kautsar","An-Nas","Al-Falaq"],0,"Al-Kautsar hanya 3 ayat."]];
+const $=s=>document.querySelector(s),esc=s=>s;
+function nav(){$("#nav").innerHTML=TABS.map(([k,l])=>`<button role="tab" aria-selected="${k===tab}" onclick="go('${k}')">${l}</button>`).join("")}
+function go(k){tab=k;nav();render();window.scrollTo(0,0);try{location.hash=k}catch(e){}}
+function why(t,d){return `<div class="why"><b>Kenapa?</b> ${t}<div class="dalil">${d}</div></div>`}
+function stepper(id,list){return `<div class="card"><div class="bar"><i id="${id}b"></i></div><div id="${id}c"></div><div class="row" style="margin-top:12px"><button class="btn ghost" onclick="st('${id}',-1)">Kembali</button><button class="btn" onclick="st('${id}',1)">Lanjut</button></div></div>`}
+const pos={wudu:0,salat:0},lists={wudu:WUDU,salat:SALAT};
+function st(id,d){const L=lists[id];pos[id]=Math.max(0,Math.min(L.length-1,pos[id]+d));drawSt(id)}
+function drawSt(id){const L=lists[id],i=pos[id],[e,t,x]=L[i];$("#"+id+"c").innerHTML=`<div class="big" aria-hidden="true">${e}</div><h3>Langkah ${i+1} dari ${L.length}: ${t}</h3><p>${x}</p>`;$("#"+id+"b").style.width=((i+1)/L.length*100)+"%"}
+let cnt=[0,0,0],cur=0;const DZ=[["سُبْحَانَ اللَّهِ","Subhanallah","Maha Suci Allah"],["الْحَمْدُ لِلَّهِ","Alhamdulillah","Segala puji bagi Allah"],["اللَّهُ أَكْبَرُ","Allahu Akbar","Allah Maha Besar"]];
+function tap(){if(cnt[cur]<33)cnt[cur]++;if(cnt[cur]===33&&cur<2){cur++}drawDz()}
+function drawDz(){const d=DZ[cur],done=cnt[2]===33;$("#dz").innerHTML=done?`<div class="big">🎉</div><h3>Barakallahu fiik! Dzikirmu selesai.</h3><p>Kamu sudah membaca 33 + 33 + 33 kali.</p><button class="btn alt" onclick="cnt=[0,0,0];cur=0;drawDz()">Ulangi</button>`:`<div class="ar" style="text-align:center">${d[0]}</div><p style="text-align:center"><b>${d[1]}</b><br><span class="sub">${d[2]}</span></p><div style="text-align:center"><button class="tasbih" onclick="tap()" aria-label="Hitung dzikir">${cnt[cur]}</button><p class="sub">dari 33. Ketuk tombol bulat untuk menghitung.</p></div>`}
+function surahView(i){const s=SURAH[i];$("#sv").innerHTML=`<h2>${s.n} (surat ke-${s.no})</h2><p class="sub">Artinya: ${s.arti}</p>${why(s.why,s.dalil)}<p class="note">Ketuk tiap ayat untuk melihat artinya.</p>`+s.ay.map((a,j)=>`<button class="ayat" aria-expanded="false" onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')!=='true')"><span class="ar">${a[0]} ﴿${j+1}﴾</span><span class="t">${a[1]}</span></button>`).join("");document.querySelectorAll("[data-s]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s==i))}
+let qi=0,qs=0;
+function quiz(){const el=$("#qz");if(qi>=QUIZ.length){el.innerHTML=`<div class="big">${qs>=6?"🏆":"⭐"}</div><h2>Skor: ${qs} dari ${QUIZ.length}</h2><p>${qs>=6?"Masyaallah, hebat sekali!":"Bagus! Baca lagi panduannya lalu coba lagi."}</p><button class="btn alt" onclick="qi=0;qs=0;quiz()">Main lagi</button>`;return}
+const q=QUIZ[qi];el.innerHTML=`<p class="sub">Pertanyaan ${qi+1} dari ${QUIZ.length}</p><h3>${q[0]}</h3>`+q[1].map((o,i)=>`<button class="opt" onclick="ans(${i},this)">${o}</button>`).join("")+`<p id="fb" aria-live="polite"></p>`}
+function ans(i,b){const q=QUIZ[qi],bs=document.querySelectorAll(".opt");bs.forEach(x=>x.disabled=true);bs[q[2]].classList.add("ok");if(i===q[2]){qs++}else b.classList.add("no");$("#fb").innerHTML=(i===q[2]?"✅ Benar! ":"💡 Belum tepat. ")+q[3]+`<br><button class="btn" style="margin-top:8px" onclick="qi++;quiz()">Lanjut</button>`}
+function render(){const m=$("#main");
+if(tab==="home")m.innerHTML=`<div class="card"><div class="big">🕌📿📖</div><h2>Ayo belajar bersama!</h2><p>Pilih petualanganmu. Setiap bagian punya alasan, dalil, cara, dan permainan.</p><div class="grid"><button class="tile" onclick="go('wudu')"><b>💧 Wudu</b><br>9 langkah bersuci</button><button class="tile" onclick="go('salat')"><b>🕌 Salat</b><br>10 langkah gerakan</button><button class="tile" onclick="go('dzikir')"><b>📿 Dzikir</b><br>Hitung 33 kali</button><button class="tile" onclick="go('juz')"><b>📖 Juz Amma</b><br>5 surat pendek</button></div></div>`;
+if(tab==="wudu"){m.innerHTML=`<div class="card"><h2>Wudu: bersuci sebelum salat</h2>${why("Salat membutuhkan kita dalam keadaan suci, seperti bersiap bertemu Allah dengan bersih.","QS. Al-Ma’idah: 6 memerintahkan membasuh wajah, tangan, mengusap kepala, dan membasuh kaki sebelum salat. Hadis riwayat Muslim: salat tidak diterima tanpa bersuci.")}</div>`+stepper("wudu");drawSt("wudu")}
+if(tab==="salat"){m.innerHTML=`<div class="card"><h2>Salat: mengingat Allah</h2>${why("Salat adalah cara kita berterima kasih dan dekat dengan Allah. Salat juga melatih disiplin dan ketenangan.","QS. Thaha: 14, “Dirikanlah salat untuk mengingat Aku.” QS. Al-‘Ankabut: 45, salat mencegah perbuatan keji dan mungkar. Hadis (HR. Bukhari): “Salatlah sebagaimana kalian melihat aku salat.”")}<h3>Jumlah rakaat</h3><div class="row">${RAKAAT.map(r=>`<span class="tile" style="min-height:0;padding:8px 14px">${r[0]}: <b>${r[1]}</b></span>`).join("")}</div><p class="note" style="margin-top:8px">Rasulullah ﷺ menyuruh anak mulai salat sejak usia tujuh tahun (HR. Abu Dawud). Orang tua mengajak dengan lembut dan sabar.</p></div>`+stepper("salat");drawSt("salat")}
+if(tab==="dzikir"){m.innerHTML=`<div class="card"><h2>Dzikir setelah salat</h2>${why("Dzikir membuat hati tenang dan mengingatkan kita bahwa Allah selalu dekat.","QS. Ar-Ra’d: 28, hati menjadi tenteram dengan mengingat Allah. HR. Muslim: setelah salat, bertasbih, bertahmid, dan bertakbir masing-masing 33 kali. HR. Bukhari dan Muslim: dua kalimat ringan di lisan tetapi berat di timbangan, yaitu Subhanallahi wa bihamdihi, Subhanallahil ‘azhim.")}<p>Awali dengan istigfar “Astaghfirullah” 3 kali, lalu mulai menghitung di bawah ini.</p></div><div class="card" id="dz"></div>`;drawDz()}
+if(tab==="juz"){m.innerHTML=`<div class="card"><h2>Juz Amma: juz ke-30</h2>${why("Belajar dan mengajarkan Al-Qur’an adalah amalan yang dicintai Allah. Surat-surat pendek mudah dihafal dan dipakai dalam salat.","HR. Bukhari: “Sebaik-baik kalian adalah yang belajar Al-Qur’an dan mengajarkannya.”")}<div class="grid">${SURAH.map((s,i)=>`<button class="tile" data-s="${i}" aria-pressed="false" onclick="surahView(${i})"><b>${s.n}</b><br><span class="sub">${s.ay.length} ayat</span></button>`).join("")}</div></div><div class="card" id="sv"></div>`;surahView(0)}
+if(tab==="kuis"){m.innerHTML=`<div class="card"><h2>⭐ Kuis seru</h2><div id="qz"></div></div>`;quiz()}
+if(tab==="sumber")m.innerHTML=`<div class="card"><h2>📚 Sumber belajar</h2><p>Al-Qur’an dan terjemahannya: Kementerian Agama RI (quran.kemenag.go.id).</p><p>Hadis: Sahih al-Bukhari, Sahih Muslim, dan Sunan Abu Dawud. Nomor hadis dapat dicek di situs hadis terpercaya sebelum dikutip di laporan.</p><p>Tata cara wudu dan salat: Kementerian Agama RI dan buku fikih ibadah dari lembaga resmi seperti MUI atau Muhammadiyah dan NU.</p><p class="note">Terjemahan di aplikasi ini diringkas untuk anak. Untuk kutipan resmi, rujuk terjemahan Kemenag. Bacaan Arab sebaiknya diperiksa guru mengaji.</p></div>`}
+const h=(location.hash||"").slice(1);if(TABS.some(t=>t[0]===h))tab=h;
+nav();render();
+</script>
+</body>
+</html>
