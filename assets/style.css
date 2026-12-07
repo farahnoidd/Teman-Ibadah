@@ -37,3 +37,5 @@ button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
 a.btn,nav a,a.tile{text-decoration:none}a.btn{display:inline-flex;align-items:center}nav a{display:inline-flex;align-items:center;flex:none;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;min-height:44px}a.tile{display:block}.ayat .t{display:block;margin-top:4px}details.ayat summary{cursor:pointer;list-style:none}
+
+.lat{font-style:italic;color:var(--mute);font-size:15px;margin:0 0 4px}

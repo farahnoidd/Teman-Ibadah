@@ -13,7 +13,7 @@ $sr = $K['surah'][$s]; ?>
   <?php kenapa($sr['why'], $sr['dalil']); ?>
   <p class="note">Ketuk tiap ayat untuk melihat artinya.</p>
   <?php foreach ($sr['ay'] as $j => $a): ?>
-    <details class="ayat"><summary><span class="ar"><?= h($a[0]) ?> ﴿<?= $j + 1 ?>﴾</span></summary><div class="t"><?= h($a[1]) ?></div></details>
+    <details class="ayat"><summary><span class="ar"><?= h($a[0]) ?> ﴿<?= $j + 1 ?>﴾</span></summary><div class="t"><span class="lat"><?= h($a[2] ?? '') ?></span><br><?= h($a[1]) ?></div></details>
   <?php endforeach; ?>
 </div>
 <?php require 'includes/footer.php'; ?>
