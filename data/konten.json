@@ -1,491 +1,1316 @@
 {
- "wudu": [
-  [
-   "🤲",
-   "Niat",
-   "Berniat dalam hati ingin berwudu karena Allah.",
-   [
-    [
-     "نَوَيْتُ الْوُضُوءَ لِرَفْعِ الْحَدَثِ الْأَصْغَرِ فَرْضًا لِلَّهِ تَعَالَى",
-     "Nawaitul wudhuu-a liraf’il hadatsil ashghari fardhan lillaahi ta’aalaa",
-     "Aku berniat wudu untuk menghilangkan hadas kecil karena Allah Ta’ala. Niat intinya di dalam hati."
+    "wudu": [
+        {
+            "langkah": 1,
+            "judul": "Membaca Bismillah & Niat Wudu",
+            "gambar": "wudu_1_niat.svg",
+            "arab": "نَوَيْتُ الْوُضُوْءَ لِرَفْعِ الْحَدَثِ الْاَصْغَرِ فَرْضًا لِلّٰهِ تَعَالٰى",
+            "latin": "Nawaitul wudhuu-a liraf'il hadatsil ashghari fardhan lillaahi ta'aalaa",
+            "arti": "Aku niat berwudu untuk menghilangkan hadas kecil fardu karena Allah Ta'ala.",
+            "penjelasan": "Mulailah dengan mengucapkan Bismillah sambil berniat di dalam hati untuk bersuci sebelum salat."
+        },
+        {
+            "langkah": 2,
+            "judul": "Membasuh Kedua Telapak Tangan",
+            "gambar": "wudu_2_tangan.svg",
+            "arab": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+            "latin": "Bismillaahir-rahmaanir-rahiim",
+            "arti": "Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
+            "penjelasan": "Basuh kedua telapak tangan hingga pergelangan sebanyak 3 kali, bersihkan sela-sela jari dengan teliti."
+        },
+        {
+            "langkah": 3,
+            "judul": "Berkumur-kumur (Madmadhah)",
+            "gambar": "wudu_3_kumur.svg",
+            "arab": "",
+            "latin": "",
+            "arti": "",
+            "penjelasan": "Ambil air dengan tangan kanan, masukkan ke mulut, berkumur untuk membersihkan sisa makanan lalu keluarkan (3 kali)."
+        },
+        {
+            "langkah": 4,
+            "judul": "Membersihkan Lubang Hidung (Istinsyaq)",
+            "gambar": "wudu_4_hidung.svg",
+            "arab": "",
+            "latin": "",
+            "arti": "",
+            "penjelasan": "Hirup sedikit air ke dalam lubang hidung secara perlahan lalu keluarkan kembali menggunakan tangan kiri (3 kali)."
+        },
+        {
+            "langkah": 5,
+            "judul": "Membasuh Seluruh Wajah",
+            "gambar": "wudu_5_wajah.svg",
+            "arab": "",
+            "latin": "",
+            "arti": "",
+            "penjelasan": "Basuh seluruh permukaan wajah mulai dari batas tumbuhnya rambut di dahi hingga bawah dagu, dan dari telinga kanan ke telinga kiri (3 kali)."
+        },
+        {
+            "langkah": 6,
+            "judul": "Membasuh Kedua Tangan Hingga Siku",
+            "gambar": "wudu_6_siku.svg",
+            "arab": "",
+            "latin": "",
+            "arti": "",
+            "penjelasan": "Basuh tangan kanan mulai dari ujung jari hingga melewati siku sebanyak 3 kali, lalu lanjutkan dengan tangan kiri sebanyak 3 kali."
+        },
+        {
+            "langkah": 7,
+            "judul": "Mengusap Sebagian Kepala",
+            "gambar": "wudu_7_kepala.svg",
+            "arab": "",
+            "latin": "",
+            "arti": "",
+            "penjelasan": "Basahi kedua telapak tangan dengan air baru, lalu usapkan ke bagian kepala dari depan ke belakang (3 kali)."
+        },
+        {
+            "langkah": 8,
+            "judul": "Membersihkan Kedua Telinga",
+            "gambar": "wudu_8_telinga.svg",
+            "arab": "",
+            "latin": "",
+            "arti": "",
+            "penjelasan": "Masukkan jari telunjuk ke bagian dalam daun telinga dan ibu jari mengusap bagian luar telinga secara bersamaan (3 kali)."
+        },
+        {
+            "langkah": 9,
+            "judul": "Membasuh Kaki & Doa Setelah Wudu",
+            "gambar": "wudu_9_kaki.svg",
+            "arab": "أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيْكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُوْلُهُ",
+            "latin": "Asyhadu an laa ilaaha illallaahu wahdahu laa syariika lahu, wa asyhadu anna Muhammadan 'abduhu wa rasuuluh",
+            "arti": "Aku bersaksi tiada Tuhan selain Allah Yang Maha Esa, dan aku bersaksi Nabi Muhammad adalah hamba dan utusan-Nya.",
+            "penjelasan": "Basuh kaki kanan hingga melewati mata kaki (3 kali), lalu kaki kiri (3 kali). Setelah selesai, menghadap kiblat dan baca doa setelah wudu."
+        }
+    ],
+    "salat": [
+        {
+            "langkah": 1,
+            "judul": "Berdiri Tegak Menghadap Kiblat & Niat",
+            "gambar": "salat_1_berdiri.svg",
+            "arab": "أُصَلِّي فَرْضَ الصُّبْحِ رَكْعَتَيْنِ مُسْتَقْبِلَ الْقِبْلَةِ أَدَاءً لِلّٰهِ تَعَالٰى",
+            "latin": "Ushalli fardhash-shubhi rak'ataini mustaqbilal qiblati adaa-an lillaahi ta'aalaa",
+            "arti": "Aku berniat salat fardu Subuh dua rakaat menghadap kiblat karena Allah Ta'ala.",
+            "penjelasan": "Berdiri tegak menghadap arah kiblat dengan pandangan tertuju ke tempat sujud, lalu hadirkan niat salat di dalam hati."
+        },
+        {
+            "langkah": 2,
+            "judul": "Takbiratul Ihram",
+            "gambar": "salat_2_takbir.svg",
+            "arab": "اَللّٰهُ أَكْبَرُ",
+            "latin": "Allaahu Akbar",
+            "arti": "Allah Mahabesar.",
+            "penjelasan": "Angkat kedua telapak tangan sejajar dengan bahu atau daun telinga sambil mengucapkan takbir dengan khusyuk."
+        },
+        {
+            "langkah": 3,
+            "judul": "Bersedekap & Membaca Doa Iftitah",
+            "gambar": "salat_3_sedekap.svg",
+            "arab": "اَللّٰهُ أَكْبَرُ كَبِيْرًا وَالْحَمْدُ لِلّٰهِ كَثِيْرًا وَسُبْحَانَ اللّٰهِ بُكْرَةً وَأَصِيْلًا",
+            "latin": "Allaahu akbar kabiiraa walhamdu lillaahi katsiiraa wa subhaanallaahi bukrataw-wa ashiilaa",
+            "arti": "Allah Mahabesar dengan sebesar-besarnya, segala puji bagi Allah dengan pujian yang banyak, dan Mahasuci Allah pada waktu pagi dan petang.",
+            "penjelasan": "Letakkan telapak tangan kanan di atas punggung tangan kiri di atas dada, kemudian baca doa iftitah dilanjutkan Surat Al-Fatihah."
+        },
+        {
+            "langkah": 4,
+            "judul": "Rukuk dengan Tuma'ninah",
+            "gambar": "salat_4_rukuk.svg",
+            "arab": "سُبْحَانَ رَبِّيَ الْعَظِيْمِ وَبِحَمْدِهِ",
+            "latin": "Subhaana rabbiyal 'azhiimi wa bihamdih (3x)",
+            "arti": "Mahasuci Tuhanku Yang Maha Agung dan segala puji bagi-Nya.",
+            "penjelasan": "Bungkukkan badan hingga punggung dan kepala rata mendatar, kedua telapak tangan memegang lutut dengan jari renggang."
+        },
+        {
+            "langkah": 5,
+            "judul": "I'tidal (Bangkit dari Rukuk)",
+            "gambar": "salat_5_itidal.svg",
+            "arab": "سَمِعَ اللّٰهُ لِمَنْ حَمِدَهُ — رَبَّنَا وَلَكَ الْحَمْدُ",
+            "latin": "Sami'allaahu liman hamidah — Rabbanaa wa lakal hamdu",
+            "arti": "Allah Maha Mendengar orang yang memuji-Nya — Ya Tuhan kami, bagi-Mu segala puji.",
+            "penjelasan": "Bangkit kembali berdiri tegak sambil mengangkat kedua tangan sejajar bahu, lalu luruskan kembali ke samping badan dengan tenang."
+        },
+        {
+            "langkah": 6,
+            "judul": "Sujud Pertama",
+            "gambar": "salat_6_sujud.svg",
+            "arab": "سُبْحَانَ رَبِّيَ الْأَعْلٰى وَبِحَمْدِهِ",
+            "latin": "Subhaana rabbiyal a'laa wa bihamdih (3x)",
+            "arti": "Mahasuci Tuhanku Yang Maha Tinggi dan segala puji bagi-Nya.",
+            "penjelasan": "Tempelkan tujuh anggota sujud ke lantai: dahi dan hidung, kedua telapak tangan, kedua lutut, serta ujung jari-jari kedua kaki."
+        },
+        {
+            "langkah": 7,
+            "judul": "Duduk di Antara Dua Sujud",
+            "gambar": "salat_7_duduk.svg",
+            "arab": "رَبِّ اغْفِرْ لِيْ وَارْحَمْنِيْ وَاجْبُرْنِيْ وَارْفَعْنِيْ وَارْزُقْنِيْ وَاهْدِنِيْ وَعَافِنِيْ وَاعْفُ عَنِّيْ",
+            "latin": "Rabbighfirlii warhamnii wajburnii warfa'nii warzuqnii wahdinii wa 'aafinii wa'fu 'annii",
+            "arti": "Ya Tuhanku, ampunilah aku, rahmatilah aku, cukupkanlah kekuranganku, angkatlah derajatku, berilah aku rezeki, berilah aku petunjuk, sehatkanlah aku, dan maafkanlah aku.",
+            "penjelasan": "Duduk dengan tenang di atas telapak kaki kiri sementara telapak kaki kanan ditegakkan (duduk iftirasy)."
+        },
+        {
+            "langkah": 8,
+            "judul": "Sujud Kedua",
+            "gambar": "salat_8_sujud2.svg",
+            "arab": "سُبْحَانَ رَبِّيَ الْأَعْلٰى وَبِحَمْدِهِ",
+            "latin": "Subhaana rabbiyal a'laa wa bihamdih (3x)",
+            "arti": "Mahasuci Tuhanku Yang Maha Tinggi dan segala puji bagi-Nya.",
+            "penjelasan": "Lakukan sujud kedua dengan posisi dan ketenangan yang sama seperti sujud pertama sebelum berdiri untuk rakaat berikutnya."
+        },
+        {
+            "langkah": 9,
+            "judul": "Duduk Tasyahud Akhir",
+            "gambar": "salat_9_tasyahud.svg",
+            "arab": "اَلتَّحِيَّاتُ الْمُبَارَكَاتُ الصَّلَوَاتُ الطَّيِّبَاتُ لِلّٰهِ، اَلسَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ",
+            "latin": "At-tahiyyaatul mubaarakaatush-shalawaatuth-thayyibaatu lillaah, as-salaamu 'alaika ayyuhan-nabiyyu wa rahmatullaahi wa barakaatuh...",
+            "arti": "Segala kehormatan, keberkahan, selawat, dan kebaikan adalah milik Allah. Semoga keselamatan, rahmat Allah, dan berkah-Nya tercurah kepadamu wahai Nabi...",
+            "penjelasan": "Pada rakaat terakhir, duduk tawarruk dan baca doa tasyahud akhir dilanjutkan selawat kepada Nabi Muhammad SAW."
+        },
+        {
+            "langkah": 10,
+            "judul": "Mengucapkan Salam",
+            "gambar": "salat_10_salam.svg",
+            "arab": "اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ",
+            "latin": "As-salaamu 'alaikum wa rahmatullaah",
+            "arti": "Semoga keselamatan dan rahmat Allah terlimpah kepada kalian.",
+            "penjelasan": "Menoleh ke arah kanan sampai pipi terlihat dari belakang sambil mengucapkan salam pertama, lalu menoleh ke kiri untuk salam kedua."
+        }
+    ],
+    "dzikir": [
+        {
+            "id": "subhanallah",
+            "judul": "Subhanallah",
+            "arab": "سُبْحَانَ اللّٰهِ",
+            "latin": "Subhaanallaah",
+            "arti": "Mahasuci Allah",
+            "target": 33,
+            "warna": "blue"
+        },
+        {
+            "id": "alhamdulillah",
+            "judul": "Alhamdulillah",
+            "arab": "اَلْحَمْدُ لِلّٰهِ",
+            "latin": "Alhamdulillaah",
+            "arti": "Segala puji bagi Allah",
+            "target": 33,
+            "warna": "green"
+        },
+        {
+            "id": "allahuakbar",
+            "judul": "Allahu Akbar",
+            "arab": "اَللّٰهُ أَكْبَرُ",
+            "latin": "Allaahu Akbar",
+            "arti": "Allah Mahabesar",
+            "target": 33,
+            "warna": "orange"
+        }
+    ],
+    "surat_pendek": [
+        {
+            "id": "al-fatihah",
+            "nama": "Al-Fatihah",
+            "arti_nama": "Pembukaan",
+            "jumlah_ayat": 7,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+                    "latin": "Bismillaahir-rahmaanir-rahiim",
+                    "arti": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
+                },
+                {
+                    "nomor": 2,
+                    "arab": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِيْنَۙ",
+                    "latin": "Al-hamdu lillaahi rabbil-'aalamiin",
+                    "arti": "Segala puji bagi Allah, Tuhan seluruh alam."
+                },
+                {
+                    "nomor": 3,
+                    "arab": "الرَّحْمٰنِ الرَّحِيْمِۙ",
+                    "latin": "Ar-rahmaanir-rahiim",
+                    "arti": "Yang Maha Pengasih lagi Maha Penyayang."
+                },
+                {
+                    "nomor": 4,
+                    "arab": "مٰلِكِ يَوْمِ الدِّيْنِۗ",
+                    "latin": "Maaliki yaumid-diin",
+                    "arti": "Pemilik hari pembalasan."
+                },
+                {
+                    "nomor": 5,
+                    "arab": "اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِيْنُۗ",
+                    "latin": "Iyyaaka na'budu wa iyyaaka nasta'iin",
+                    "arti": "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami mohon pertolongan."
+                },
+                {
+                    "nomor": 6,
+                    "arab": "اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيْمَۙ",
+                    "latin": "Ihdinash-shiraathal-mustaqiim",
+                    "arti": "Tunjukilah kami jalan yang lurus."
+                },
+                {
+                    "nomor": 7,
+                    "arab": "صِرَاطَ الَّذِيْنَ اَنْعَمْتَ عَلَيْهِمْ ەۙ غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّاۤلِّيْنَ",
+                    "latin": "Shiraathal-ladziina an'amta 'alaihim ghairil-maghdhuubi 'alaihim wa ladh-dhaalliin",
+                    "arti": "(yaitu) jalan orang-orang yang telah Engkau beri nikmat kepadanya; bukan (jalan) mereka yang dimurkai, dan bukan (pula jalan) mereka yang sesat."
+                }
+            ]
+        },
+        {
+            "id": "an-nas",
+            "nama": "An-Nas",
+            "arti_nama": "Manusia",
+            "jumlah_ayat": 6,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "قُلْ اَعُوْذُ بِرَبِّ النَّاسِۙ",
+                    "latin": "Qul a'uudzu birabbin-naas",
+                    "arti": "Katakanlah (Nabi Muhammad), 'Aku berlindung kepada Tuhan manusia,'"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "مَلِكِ النَّاسِۙ",
+                    "latin": "Malikin-naas",
+                    "arti": "Raja manusia,"
+                },
+                {
+                    "nomor": 3,
+                    "arab": "اِلٰهِ النَّاسِۙ",
+                    "latin": "Ilaahin-naas",
+                    "arti": "Sembahan manusia,"
+                },
+                {
+                    "nomor": 4,
+                    "arab": "مِنْ شَرِّ الْوَسْوَاسِ ەۙ الْخَنَّاسِۖ",
+                    "latin": "Min syarril-waswaasil-khannaas",
+                    "arti": "dari kejahatan (setan) bisikan yang bersembunyi,"
+                },
+                {
+                    "nomor": 5,
+                    "arab": "الَّذِيْ يُوَسْوِسُ فِيْ صُدُوْرِ النَّاسِۙ",
+                    "latin": "Alladzii yuwaswisu fii shuduurin-naas",
+                    "arti": "yang membisikkan (kejahatan) ke dalam dada manusia,"
+                },
+                {
+                    "nomor": 6,
+                    "arab": "مِنَ الْجِنَّةِ وَالنَّاسِ",
+                    "latin": "Minal-jinnati wan-naas",
+                    "arti": "dari (golongan) jin dan manusia."
+                }
+            ]
+        },
+        {
+            "id": "al-falaq",
+            "nama": "Al-Falaq",
+            "arti_nama": "Waktu Subuh",
+            "jumlah_ayat": 5,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِۙ",
+                    "latin": "Qul a'uudzu birabbil-falaq",
+                    "arti": "Katakanlah (Nabi Muhammad), 'Aku berlindung kepada Tuhan yang (menjaga) fajar (subuh),'"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "مِنْ شَرِّ مَا خَلَقَۙ",
+                    "latin": "Min syarri maa khalaq",
+                    "arti": "dari kejahatan (makhluk yang) Dia ciptakan,"
+                },
+                {
+                    "nomor": 3,
+                    "arab": "وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَۙ",
+                    "latin": "Wa min syarri ghaasiqin idzaa waqab",
+                    "arti": "dan dari kejahatan malam apabila telah gelap gulita,"
+                },
+                {
+                    "nomor": 4,
+                    "arab": "وَمِنْ شَرِّ النَّفّٰثٰتِ فِى الْعُقَدِۙ",
+                    "latin": "Wa min syarrin-naffaatsaati fil-'uqad",
+                    "arti": "dan dari kejahatan perempuan-perempuan (penyihir) yang meniup pada buhul-buhul (talinya),"
+                },
+                {
+                    "nomor": 5,
+                    "arab": "وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ",
+                    "latin": "Wa min syarri haasidin idzaa hasad",
+                    "arti": "dan dari kejahatan orang yang dengki apabila dia dengki."
+                }
+            ]
+        },
+        {
+            "id": "al-ikhlas",
+            "nama": "Al-Ikhlas",
+            "arti_nama": "Kemurnian Keesaan Allah",
+            "jumlah_ayat": 4,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ",
+                    "latin": "Qul huwallaahu ahad",
+                    "arti": "Katakanlah (Nabi Muhammad), 'Dialah Allah Yang Maha Esa.'"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "اَللّٰهُ الصَّمَدُۚ",
+                    "latin": "Allaahush-shamad",
+                    "arti": "Allah tempat meminta segala sesuatu."
+                },
+                {
+                    "nomor": 3,
+                    "arab": "لَمْ يَلِدْ وَلَمْ يُوْلَدْۙ",
+                    "latin": "Lam yalid wa lam yuulad",
+                    "arti": "Dia tidak beranak dan tidak pula diperanakkan,"
+                },
+                {
+                    "nomor": 4,
+                    "arab": "وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ",
+                    "latin": "Wa lam yakul lahuu kufuwan ahad",
+                    "arti": "serta tidak ada sesuatu pun yang setara dengan-Nya."
+                }
+            ]
+        },
+        {
+            "id": "al-lahab",
+            "nama": "Al-Lahab",
+            "arti_nama": "Gejolak Api",
+            "jumlah_ayat": 5,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "تَبَّتْ يَدَآ اَبِيْ لَهَبٍ وَّتَبَّۗ",
+                    "latin": "Tabbat yadaa abii lahabiw wa tabb",
+                    "arti": "Binasalah kedua tangan Abu Lahab dan benar-benar binasa dia!"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "مَآ اَغْنٰى عَنْهُ مَالُهٗ وَمَا كَسَبَۗ",
+                    "latin": "Maa aghnaa 'anhu maaluhuu wa maa kasab",
+                    "arti": "Tidaklah berguna baginya hartanya dan apa yang dia usahakan."
+                },
+                {
+                    "nomor": 3,
+                    "arab": "سَيَصْلٰى نَارًا ذَاتَ لَهَبٍۙ",
+                    "latin": "Sayashlaa naaran dzaata lahab",
+                    "arti": "Kelak dia akan masuk ke dalam api yang bergejolak (neraka),"
+                },
+                {
+                    "nomor": 4,
+                    "arab": "وَّامْرَاَتُهٗ ۗحَمَّالَةَ الْحَطَبِۚ",
+                    "latin": "Wamra-atuhuu hammaalatal-hathab",
+                    "arti": "dan (begitu pula) istrinya, pembawa kayu bakar (penyebar fitnah)."
+                },
+                {
+                    "nomor": 5,
+                    "arab": "فِيْ جِيْدِهَا حَبْلٌ مِّنْ مَّسَدٍ",
+                    "latin": "Fii jiidihaa hablum mim masad",
+                    "arti": "Di lehernya ada tali dari sabut yang dipintal."
+                }
+            ]
+        },
+        {
+            "id": "an-nasr",
+            "nama": "An-Nasr",
+            "arti_nama": "Pertolongan",
+            "jumlah_ayat": 3,
+            "kategori": "Madaniyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "اِذَا جَاۤءَ نَصْرُ اللّٰهِ وَالْفَتْحُۙ",
+                    "latin": "Idzaa jaa-a nashrullaahi wal-fath",
+                    "arti": "Apabila telah datang pertolongan Allah dan kemenangan,"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "وَرَاَيْتَ النَّاسَ يَدْخُلُوْنَ فِيْ دِيْنِ اللّٰهِ اَفْوَاجًاۙ",
+                    "latin": "Wa ra-aitan-naasa yadkhuluuna fii diinillaahi afwaajaa",
+                    "arti": "dan engkau melihat manusia berbondong-bondong masuk agama Allah,"
+                },
+                {
+                    "nomor": 3,
+                    "arab": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُۗ اِنَّهٗ كَانَ تَوَّابًا",
+                    "latin": "Fasabbih bihamdi rabbika wastaghfirh, innahuu kaana tawwaabaa",
+                    "arti": "bertasbihlah dengan memuji Tuhanmu dan mohonlah ampunan kepada-Nya. Sesungguhnya Dia Maha Penerima tobat."
+                }
+            ]
+        },
+        {
+            "id": "al-kafirun",
+            "nama": "Al-Kafirun",
+            "arti_nama": "Orang-Orang Kafir",
+            "jumlah_ayat": 6,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَۙ",
+                    "latin": "Qul yaa ayyuhal-kaafiruun",
+                    "arti": "Katakanlah (Nabi Muhammad), 'Wahai orang-orang kafir,'"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "لَآ اَعْبُدُ مَا تَعْبُدُوْنَۙ",
+                    "latin": "Laa a'budu maa ta'buduun",
+                    "arti": "aku tidak akan menyembah apa yang kamu sembah."
+                },
+                {
+                    "nomor": 3,
+                    "arab": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۚ",
+                    "latin": "Wa laa antum 'aabiduuna maa a'bud",
+                    "arti": "Kamu juga bukan penyembah apa yang aku sembah."
+                },
+                {
+                    "nomor": 4,
+                    "arab": "وَلَآ اَنَا۠ عَابِدٌ مَّا عَبَدْتُّمْۙ",
+                    "latin": "Wa laa ana 'aabidum maa 'abattum",
+                    "arti": "Aku juga tidak pernah menjadi penyembah apa yang kamu sembah."
+                },
+                {
+                    "nomor": 5,
+                    "arab": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۗ",
+                    "latin": "Wa laa antum 'aabiduuna maa a'bud",
+                    "arti": "Kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah."
+                },
+                {
+                    "nomor": 6,
+                    "arab": "لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ",
+                    "latin": "Lakum diinukum wa liya diin",
+                    "arti": "Untukmu agamamu dan untukku agamaku."
+                }
+            ]
+        },
+        {
+            "id": "al-kautsar",
+            "nama": "Al-Kautsar",
+            "arti_nama": "Nikmat yang Banyak",
+            "jumlah_ayat": 3,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "اِنَّآ اَعْطَيْنٰكَ الْكَوْثَرَۗ",
+                    "latin": "Innaa a'thainaakal-kautsar",
+                    "arti": "Sesungguhnya Kami telah memberimu (Nabi Muhammad) nikmat yang banyak."
+                },
+                {
+                    "nomor": 2,
+                    "arab": "فَصَلِّ لِرَبِّكَ وَانْحَرْۗ",
+                    "latin": "Fashalli lirabbika wanhar",
+                    "arti": "Maka, laksanakanlah salat karena Tuhanmu dan berkurbanlah!"
+                },
+                {
+                    "nomor": 3,
+                    "arab": "اِنَّ شَانِئَكَ هُوَ الْاَبْتَرُ",
+                    "latin": "Inna syaani-aka huwal-abtar",
+                    "arti": "Sesungguhnya orang yang membencimu, dialah yang terputus (dari rahmat Allah)."
+                }
+            ]
+        },
+        {
+            "id": "al-maun",
+            "nama": "Al-Ma'un",
+            "arti_nama": "Barang-Barang yang Berguna",
+            "jumlah_ayat": 7,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "اَرَءَيْتَ الَّذِيْ يُكَذِّبُ بِالدِّيْنِۗ",
+                    "latin": "Ara-aital-ladzii yukadzdzibu bid-diin",
+                    "arti": "Tahukah kamu (orang) yang mendustakan agama?"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "فَذٰلِكَ الَّذِيْ يَدُعُّ الْيَتِيْمَۙ",
+                    "latin": "Fadzaalikal-ladzii yadu''ul-yatiim",
+                    "arti": "Itulah orang yang menghardik anak yatim,"
+                },
+                {
+                    "nomor": 3,
+                    "arab": "وَلَا يَحُضُّ عَلٰى طَعَامِ الْمِسْكِيْنِۗ",
+                    "latin": "Wa laa yahudhdhu 'alaa tha'aamil-miskiin",
+                    "arti": "dan tidak menganjurkan untuk memberi makan orang miskin."
+                },
+                {
+                    "nomor": 4,
+                    "arab": "فَوَيْلٌ لِّلْمُصَلِّيْنَۙ",
+                    "latin": "Fawailul lil-mushalliin",
+                    "arti": "Celakalah orang-orang yang melaksanakan salat,"
+                },
+                {
+                    "nomor": 5,
+                    "arab": "الَّذِيْنَ هُمْ عَنْ صَلَاتِهِمْ سَاهُوْنَۙ",
+                    "latin": "Alladziina hum 'an shalaatihim saahuun",
+                    "arti": "(yaitu) yang lalai terhadap salatnya,"
+                },
+                {
+                    "nomor": 6,
+                    "arab": "الَّذِيْنَ هُمْ يُرَاۤءُوْنَۙ",
+                    "latin": "Alladziina hum yuraa-uun",
+                    "arti": "yang berbuat riya,"
+                },
+                {
+                    "nomor": 7,
+                    "arab": "وَيَمْنَعُوْنَ الْمَاعُوْنَ",
+                    "latin": "Wa yamna'uunal-maa'uun",
+                    "arti": "dan enggan (memberi) bantuan."
+                }
+            ]
+        },
+        {
+            "id": "quraisy",
+            "nama": "Quraisy",
+            "arti_nama": "Suku Quraisy",
+            "jumlah_ayat": 4,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "لِاِيْلٰفِ قُرَيْشٍۙ",
+                    "latin": "Li-iilaafi quraisy",
+                    "arti": "Disebabkan oleh kebiasaan orang-orang Quraisy,"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "اٖلٰفِهِمْ رِحْلَةَ الشِّتَاۤءِ وَالصَّيْفِۚ",
+                    "latin": "Iilaafihim rihlatasy-syitaa-i wash-shaif",
+                    "arti": "(yaitu) kebiasaan mereka bepergian pada musim dingin dan musim panas (sehingga mendapatkan banyak keuntungan),"
+                },
+                {
+                    "nomor": 3,
+                    "arab": "فَلْيَعْبُدُوْا رَبَّ هٰذَا الْبَيْتِۙ",
+                    "latin": "Falya'buduu rabba haadzal-bait",
+                    "arti": "maka hendaklah mereka menyembah Tuhan (pemilik) rumah ini (Ka'bah),"
+                },
+                {
+                    "nomor": 4,
+                    "arab": "الَّذِيْٓ اَطْعَمَهُمْ مِّنْ جُوْعٍ ەۙ وَّاٰمَنَهُمْ مِّنْ خَوْفٍ",
+                    "latin": "Alladzii ath'amahum min juu'iw wa aamanahum min khauf",
+                    "arti": "yang telah memberi mereka makanan untuk menghilangkan lapar dan mengamankan mereka dari rasa ketakutan."
+                }
+            ]
+        },
+        {
+            "id": "al-fil",
+            "nama": "Al-Fil",
+            "arti_nama": "Pasukan Gajah",
+            "jumlah_ayat": 5,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "اَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِاَصْحٰبِ الْفِيْلِۗ",
+                    "latin": "Alam tara kaifa fa'ala rabbuka bi-ash-haabil-fiil",
+                    "arti": "Tidakkah engkau (Nabi Muhammad) memperhatikan bagaimana Tuhanmu telah bertindak terhadap pasukan bergajah?"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "اَلَمْ يَجْعَلْ كَيْدَهُمْ فِيْ تَضْلِيْلٍۙ",
+                    "latin": "Alam yaj'al kaidahum fii tadhliil",
+                    "arti": "Bukankah Dia telah menjadikan tipu daya mereka itu sia-sia?"
+                },
+                {
+                    "nomor": 3,
+                    "arab": "وَّاَرْسَلَ عَلَيْهِمْ طَيْرًا اَبَابِيْلَۙ",
+                    "latin": "Wa arsala 'alaihim thairan abaabiil",
+                    "arti": "Dia mengirimkan kepada mereka burung yang berbondong-bondong,"
+                },
+                {
+                    "nomor": 4,
+                    "arab": "تَرْمِيْهِمْ بِحِجَارَةٍ مِّنْ سِجِّيْلٍۙ",
+                    "latin": "Tarmiihim bihijaaratim min sijjiil",
+                    "arti": "yang melempari mereka dengan batu dari tanah liat yang dibakar,"
+                },
+                {
+                    "nomor": 5,
+                    "arab": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُوْلٍ",
+                    "latin": "Faja'alahum ka'ashfim ma'kuul",
+                    "arti": "sehingga Dia menjadikan mereka seperti daun-daun yang dimakan (ulat)."
+                }
+            ]
+        },
+        {
+            "id": "al-asr",
+            "nama": "Al-Asr",
+            "arti_nama": "Demi Masa",
+            "jumlah_ayat": 3,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "وَالْعَصْرِۙ",
+                    "latin": "Wal-'ashr",
+                    "arti": "Demi masa,"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ",
+                    "latin": "Innal-insaana lafii khusr",
+                    "arti": "sesungguhnya manusia benar-benar berada dalam kerugian,"
+                },
+                {
+                    "nomor": 3,
+                    "arab": "اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ",
+                    "latin": "Illal-ladziina aamanuu wa 'amilush-shaalihaati wa tawaashau bil-haqqi wa tawaashau bish-shabr",
+                    "arti": "kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran."
+                }
+            ]
+        },
+        {
+            "id": "al-humazah",
+            "nama": "Al-Humazah",
+            "arti_nama": "Pengumpat",
+            "jumlah_ayat": 9,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍۙ",
+                    "latin": "Wailul likulli humazatil lumazah",
+                    "arti": "Celakalah bagi setiap pengumpat dan pencela,"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "الَّذِيْ جَمَعَ مَالًا وَّعَدَّدَهٗۙ",
+                    "latin": "Alladzi jama'a malaw wa 'addadah",
+                    "arti": "yang mengumpulkan harta dan menghitung-hitungnya,"
+                },
+                {
+                    "nomor": 3,
+                    "arab": "يَحْسَبُ اَنَّ مَالَهٗٓ اَخْلَدَهٗۚ",
+                    "latin": "Yahsabu anna malahu akhladah",
+                    "arti": "dia (manusia) mengira bahwa hartanya itu dapat mengekalkannya."
+                },
+                {
+                    "nomor": 4,
+                    "arab": "كَلَّا لَيُنْۢبَذَنَّ فِى الْحُطَمَةِۖ",
+                    "latin": "Kalla layumbadzanna fil-hutamah",
+                    "arti": "Sekali-kali tidak! Pasti dia akan dilemparkan ke dalam (neraka) Hutamah."
+                },
+                {
+                    "nomor": 5,
+                    "arab": "وَمَآ اَدْرٰىكَ مَا الْحُطَمَةُ ۗ",
+                    "latin": "Wa ma adraka mal-hutamah",
+                    "arti": "Dan tahukah kamu apakah (neraka) Hutamah itu?"
+                },
+                {
+                    "nomor": 6,
+                    "arab": "نَارُ اللّٰهِ الْمُوْقَدَةُۙ",
+                    "latin": "Narullahil-muqadah",
+                    "arti": "(Yaitu) api (azab) Allah yang dinyalakan,"
+                },
+                {
+                    "nomor": 7,
+                    "arab": "الَّتِيْ تَطَّلِعُ عَلَى الْاَفْـِٕدَةِۗ",
+                    "latin": "Allati tattali'u 'alal-af'idah",
+                    "arti": "yang (membakar) sampai ke hati."
+                },
+                {
+                    "nomor": 8,
+                    "arab": "اِنَّهَا عَلَيْهِمْ مُّؤْصَدَةٌۙ",
+                    "latin": "Innaha 'alaihim mu'sadah",
+                    "arti": "Sungguh, api itu ditutup rapat atas (diri) mereka,"
+                },
+                {
+                    "nomor": 9,
+                    "arab": "فِيْ عَمَدٍ مُّمَدَّدَةٍ ࣖ",
+                    "latin": "Fi 'amadim mumaddadah",
+                    "arti": "(sedang mereka itu) diikat pada tiang-tiang yang panjang."
+                }
+            ]
+        },
+        {
+            "id": "at-takatsur",
+            "nama": "At-Takatsur",
+            "arti_nama": "Bermegah-megahan",
+            "jumlah_ayat": 8,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "اَلْهٰىكُمُ التَّكَاثُرُۙ",
+                    "latin": "Alhakumut-takatsur",
+                    "arti": "Bermegah-megahan telah melalaikan kamu,"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "حَتّٰى زُرْتُمُ الْمَقَابِرَۗ",
+                    "latin": "Hatta zurtumul-maqabir",
+                    "arti": "sampai kamu masuk ke dalam kubur."
+                },
+                {
+                    "nomor": 3,
+                    "arab": "كَلَّا سَوْفَ تَعْلَمُوْنَۙ",
+                    "latin": "Kalla saufa ta'lamun",
+                    "arti": "Sekali-kali tidak! Kelak kamu akan mengetahui (akibat perbuatanmu itu),"
+                },
+                {
+                    "nomor": 4,
+                    "arab": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُوْنَ",
+                    "latin": "Tsumma kalla saufa ta'lamun",
+                    "arti": "kemudian sekali-kali tidak! Kelak kamu akan mengetahui."
+                },
+                {
+                    "nomor": 5,
+                    "arab": "كَلَّا لَوْ تَعْلَمُوْنَ عِلْمَ الْيَقِيْنِۗ",
+                    "latin": "Kalla lau ta'lamuna 'ilmal-yaqin",
+                    "arti": "Sekali-kali tidak! Sekiranya kamu mengetahui dengan pasti,"
+                },
+                {
+                    "nomor": 6,
+                    "arab": "لَتَرَوُنَّ الْجَحِيْمَۙ",
+                    "latin": "Latarawunnal-jahim",
+                    "arti": "niscaya kamu benar-benar akan melihat neraka Jahim,"
+                },
+                {
+                    "nomor": 7,
+                    "arab": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِيْنِۙ",
+                    "latin": "Tsumma latarawunnaha 'ainal-yaqin",
+                    "arti": "kemudian kamu benar-benar akan melihatnya dengan mata kepala sendiri,"
+                },
+                {
+                    "nomor": 8,
+                    "arab": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَىِٕذٍ عَنِ النَّعِيْمِ ࣖ",
+                    "latin": "Tsumma latus'alunna yauma'idzin 'anin-na'im",
+                    "arti": "kemudian kamu benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu)."
+                }
+            ]
+        },
+        {
+            "id": "al-qariah",
+            "nama": "Al-Qari'ah",
+            "arti_nama": "Hari Kiamat",
+            "jumlah_ayat": 11,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "اَلْقَارِعَةُۙ",
+                    "latin": "Al-qari'ah",
+                    "arti": "Hari Kiamat,"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "مَا الْقَارِعَةُ ۚ",
+                    "latin": "Mal-qari'ah",
+                    "arti": "Apakah hari Kiamat itu?"
+                },
+                {
+                    "nomor": 3,
+                    "arab": "وَمَآ اَدْرٰىكَ مَا الْقَارِعَةُ ۗ",
+                    "latin": "Wa ma adraka mal-qari'ah",
+                    "arti": "Dan tahukah kamu apakah hari Kiamat itu?"
+                },
+                {
+                    "nomor": 4,
+                    "arab": "يَوْمَ يَكُوْنُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوْثِۙ",
+                    "latin": "Yauma yakunun-nasu kal-farasyil-mabtsuts",
+                    "arti": "Pada hari itu manusia seperti laron yang beterbangan,"
+                },
+                {
+                    "nomor": 5,
+                    "arab": "وَتَكُوْنُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوْشِۗ",
+                    "latin": "Wa takunul-jibalu kal-'ihnil-manfusy",
+                    "arti": "dan gunung-gunung seperti bulu yang dihambur-hamburkan."
+                },
+                {
+                    "nomor": 6,
+                    "arab": "فَاَمَّا مَنْ ثَقُلَتْ مَوَازِيْنُهٗۙ",
+                    "latin": "Fa amma man tsaqulat mawazinuh",
+                    "arti": "Maka adapun orang yang berat timbangan (kebaikan)nya,"
+                },
+                {
+                    "nomor": 7,
+                    "arab": "فَهُوَ فِيْ عِيْشَةٍ رَّاضِيَةٍۗ",
+                    "latin": "Fa huwa fi 'isyatir radhiyah",
+                    "arti": "maka dia berada dalam kehidupan yang memuaskan (senang)."
+                },
+                {
+                    "nomor": 8,
+                    "arab": "وَاَمَّا مَنْ خَفَّتْ مَوَازِيْنُهٗۙ",
+                    "latin": "Wa amma man khaffat mawazinuh",
+                    "arti": "Dan adapun orang yang ringan timbangan (kebaikan)nya,"
+                },
+                {
+                    "nomor": 9,
+                    "arab": "فَاُمُّهُ هَاوِيَةٌ ۗ",
+                    "latin": "Fa ummuhu hawiyah",
+                    "arti": "maka tempat kembalinya adalah neraka Hawiyah."
+                },
+                {
+                    "nomor": 10,
+                    "arab": "وَمَآ اَدْرٰىكَ مَا هِيَهْۗ",
+                    "latin": "Wa ma adraka ma hiyah",
+                    "arti": "Dan tahukah kamu apakah neraka Hawiyah itu?"
+                },
+                {
+                    "nomor": 11,
+                    "arab": "نَارٌ حَامِيَةٌ ࣖ",
+                    "latin": "Narun hamiyah",
+                    "arti": "(Yaitu) api yang sangat panas."
+                }
+            ]
+        },
+        {
+            "id": "al-zalzalah",
+            "nama": "Al-Zalzalah",
+            "arti_nama": "Guncangan",
+            "jumlah_ayat": 8,
+            "kategori": "Madaniyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "اِذَا زُلْزِلَتِ الْاَرْضُ زِلْزَالَهَاۙ",
+                    "latin": "Idza zulzilatil-ardhu zilzalaha",
+                    "arti": "Apabila bumi diguncangkan dengan guncangan yang dahsyat,"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "وَاَخْرَجَتِ الْاَرْضُ اَثْقَالَهَاۙ",
+                    "latin": "Wa akhrajatil-ardhu atsqalaha",
+                    "arti": "dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya,"
+                },
+                {
+                    "nomor": 3,
+                    "arab": "وَقَالَ الْاِنْسَانُ مَا لَهَاۚ",
+                    "latin": "Wa qalal-insanu ma laha",
+                    "arti": "dan manusia bertanya, \"Apa yang terjadi pada bumi ini?\""
+                },
+                {
+                    "nomor": 4,
+                    "arab": "يَوْمَىِٕذٍ تُحَدِّثُ اَخْبَارَهَاۙ",
+                    "latin": "Yauma'idzin tuhadditsu akhbaraha",
+                    "arti": "Pada hari itu bumi menyampaikan beritanya,"
+                },
+                {
+                    "nomor": 5,
+                    "arab": "بِاَنَّ رَبَّكَ اَوْحٰى لَهَاۗ",
+                    "latin": "Bi'anna rabbaka auha laha",
+                    "arti": "karena sesungguhnya Tuhanmu telah memerintahkan (yang sedemikian itu) kepadanya."
+                },
+                {
+                    "nomor": 6,
+                    "arab": "يَوْمَىِٕذٍ يَّصْدُرُ النَّاسُ اَشْتَاتًا ەۙ لِّيُرَوْا اَعْمَالَهُمْۗ",
+                    "latin": "Yauma'idziy yashdurun-nasu asytatal liyurau a'malahum",
+                    "arti": "Pada hari itu manusia keluar dari kuburnya dalam keadaan berkelompok-kelompok, untuk diperlihatkan kepada mereka (balasan) semua perbuatannya."
+                },
+                {
+                    "nomor": 7,
+                    "arab": "فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ",
+                    "latin": "Famay ya'mal mitsqala dzarratin khairay yarah",
+                    "arti": "Maka barangsiapa mengerjakan kebaikan seberat zarrah, niscaya dia akan melihat (balasan)nya."
+                },
+                {
+                    "nomor": 8,
+                    "arab": "وَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَّرَهٗ ࣖ",
+                    "latin": "Wa may ya'mal mitsqala dzarratin syarray yarah",
+                    "arti": "Dan barangsiapa mengerjakan kejahatan seberat zarrah, niscaya dia akan melihat (balasan)nya."
+                }
+            ]
+        },
+        {
+            "id": "ad-duha",
+            "nama": "Ad-Duha",
+            "arti_nama": "Waktu Duha",
+            "jumlah_ayat": 11,
+            "kategori": "Makkiyah",
+            "ayat": [
+                {
+                    "nomor": 1,
+                    "arab": "وَالضُّحٰىۙ",
+                    "latin": "Wadh-dhuha",
+                    "arti": "Demi waktu duha (ketika matahari naik sepenggalah),"
+                },
+                {
+                    "nomor": 2,
+                    "arab": "وَالَّيْلِ اِذَا سَجٰىۙ",
+                    "latin": "Wal-laili idza saja",
+                    "arti": "dan demi malam apabila telah sunyi,"
+                },
+                {
+                    "nomor": 3,
+                    "arab": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلٰىۗ",
+                    "latin": "Ma wadda'aka rabbuka wa ma qala",
+                    "arti": "Tuhanmu tidak meninggalkan engkau (Muhammad) dan tidak (pula) membencimu,"
+                },
+                {
+                    "nomor": 4,
+                    "arab": "وَلَلْاٰخِرَةُ خَيْرٌ لَّكَ مِنَ الْاُوْلٰىۗ",
+                    "latin": "Wa lal-akhiratu khairul laka minal-ula",
+                    "arti": "dan sungguh, yang kemudian itu lebih baik bagimu daripada yang permulaan."
+                },
+                {
+                    "nomor": 5,
+                    "arab": "وَلَسَوْفَ يُعْطِيْكَ رَبُّكَ فَتَرْضٰىۗ",
+                    "latin": "Wa lasaufa yu'thika rabbuka fatardha",
+                    "arti": "Dan sungguh, kelak Tuhanmu pasti memberikan karunia-Nya kepadamu, sehingga engkau menjadi puas."
+                },
+                {
+                    "nomor": 6,
+                    "arab": "اَلَمْ يَجِدْكَ يَتِيْمًا فَاٰوٰىۖ",
+                    "latin": "Alam yajidka yatiman fa awa",
+                    "arti": "Bukankah Dia mendapatimu sebagai seorang yatim, lalu Dia melindungi(mu),"
+                },
+                {
+                    "nomor": 7,
+                    "arab": "وَوَجَدَكَ ضَاۤلًّا فَهَدٰىۖ",
+                    "latin": "Wa wajadaka dhallan fa hada",
+                    "arti": "dan Dia mendapatimu sebagai seorang yang bingung, lalu Dia memberikan petunjuk,"
+                },
+                {
+                    "nomor": 8,
+                    "arab": "وَوَجَدَكَ عَاۤىِٕلًا فَاَغْنٰىۗ",
+                    "latin": "Wa wajadaka 'a'ilan fa aghna",
+                    "arti": "dan Dia mendapatimu sebagai seorang yang kekurangan, lalu Dia memberikan kecukupan."
+                },
+                {
+                    "nomor": 9,
+                    "arab": "فَاَمَّا الْيَتِيْمَ فَلَا تَقْهَرْۗ",
+                    "latin": "Fa ammal-yatima fala taqhar",
+                    "arti": "Maka terhadap anak yatim janganlah engkau berlaku sewenang-wenang."
+                },
+                {
+                    "nomor": 10,
+                    "arab": "وَاَمَّا السَّاۤىِٕلَ فَلَا تَنْهَرْ",
+                    "latin": "Wa ammas-sa'ila fala tanhar",
+                    "arti": "Dan terhadap orang yang meminta-minta janganlah engkau menghardik(nya)."
+                },
+                {
+                    "nomor": 11,
+                    "arab": "وَاَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ ࣖ",
+                    "latin": "Wa ama bini'mati rabbika fahaddits",
+                    "arti": "Dan terhadap nikmat Tuhanmu hendaklah engkau nyatakan (dengan bersyukur)."
+                }
+            ]
+        }
+    ],
+    "kuis": [
+        {
+            "kategori": "Wudu",
+            "pertanyaan": "Apa bacaan yang pertama kali diucapkan saat memulai wudu?",
+            "pilihan": [
+                "Bismillahirrahmanirrahim",
+                "Alhamdulillah",
+                "Allahu Akbar",
+                "Astaghfirullah"
+            ],
+            "jawaban": "Bismillahirrahmanirrahim",
+            "penjelasan": "Setiap perbuatan baik termasuk berwudu dimulai dengan membaca Bismillah."
+        },
+        {
+            "kategori": "Wudu",
+            "pertanyaan": "Berapa kali sunah membasuh setiap anggota wudu seperti wajah dan tangan?",
+            "pilihan": [
+                "3 kali",
+                "1 kali",
+                "5 kali",
+                "7 kali"
+            ],
+            "jawaban": "3 kali",
+            "penjelasan": "Sunah membasuh anggota wudu adalah sebanyak 3 kali secara merata."
+        },
+        {
+            "kategori": "Wudu",
+            "pertanyaan": "Setelah membasuh kedua telapak tangan, gerakan wudu selanjutnya adalah...",
+            "pilihan": [
+                "Berkumur-kumur",
+                "Membasuh kaki",
+                "Mengusap kepala",
+                "Membasuh siku"
+            ],
+            "jawaban": "Berkumur-kumur",
+            "penjelasan": "Urutan setelah membasuh telapak tangan adalah berkumur-kumur (madmadhah)."
+        },
+        {
+            "kategori": "Wudu",
+            "pertanyaan": "Batas membasuh tangan saat berwudu adalah dari ujung jari sampai...",
+            "pilihan": [
+                "Melewati siku",
+                "Pergelangan tangan",
+                "Setengah lengan",
+                "Bahu"
+            ],
+            "jawaban": "Melewati siku",
+            "penjelasan": "Tangan wajib dibasuh dari ujung jari hingga melewati siku."
+        },
+        {
+            "kategori": "Wudu",
+            "pertanyaan": "Anggota tubuh terakhir yang dibasuh dalam urutan wudu adalah...",
+            "pilihan": [
+                "Kedua kaki hingga mata kaki",
+                "Kedua telinga",
+                "Wajah",
+                "Kepala"
+            ],
+            "jawaban": "Kedua kaki hingga mata kaki",
+            "penjelasan": "Tertib wudu diakhiri dengan membasuh kaki kanan lalu kaki kiri hingga mata kaki."
+        },
+        {
+            "kategori": "Wudu",
+            "pertanyaan": "Menghirup sedikit air ke lubang hidung lalu mengeluarkannya disebut...",
+            "pilihan": [
+                "Istinsyaq",
+                "Tuma'ninah",
+                "I'tidal",
+                "Tawarruk"
+            ],
+            "jawaban": "Istinsyaq",
+            "penjelasan": "Istinsyaq adalah membersihkan lubang hidung dengan air saat berwudu."
+        },
+        {
+            "kategori": "Salat",
+            "pertanyaan": "Bacaan takbir pertama saat memulai gerakan salat disebut...",
+            "pilihan": [
+                "Takbiratul Ihram",
+                "Salam",
+                "Tasyahud",
+                "I'tidal"
+            ],
+            "jawaban": "Takbiratul Ihram",
+            "penjelasan": "Salat dibuka dengan Takbiratul Ihram sambil mengucapkan Allahu Akbar."
+        },
+        {
+            "kategori": "Salat",
+            "pertanyaan": "Apa bacaan tasbih ketika sedang melakukan gerakan rukuk?",
+            "pilihan": [
+                "Subhaana rabbiyal 'azhiimi wa bihamdih",
+                "Subhaana rabbiyal a'laa wa bihamdih",
+                "Sami'allaahu liman hamidah",
+                "As-salaamu 'alaikum wa rahmatullaah"
+            ],
+            "jawaban": "Subhaana rabbiyal 'azhiimi wa bihamdih",
+            "penjelasan": "Saat rukuk kita membaca Subhaana rabbiyal 'azhiimi wa bihamdih sebanyak 3 kali."
+        },
+        {
+            "kategori": "Salat",
+            "pertanyaan": "Gerakan bangkit berdiri tegak setelah rukuk disebut...",
+            "pilihan": [
+                "I'tidal",
+                "Sujud",
+                "Tasyahud",
+                "Sedekap"
+            ],
+            "jawaban": "I'tidal",
+            "penjelasan": "I'tidal adalah berdiri tegak setelah rukuk sambil membaca Sami'allaahu liman hamidah."
+        },
+        {
+            "kategori": "Salat",
+            "pertanyaan": "Apa bacaan tasbih ketika sedang bersujud?",
+            "pilihan": [
+                "Subhaana rabbiyal a'laa wa bihamdih",
+                "Subhaana rabbiyal 'azhiimi wa bihamdih",
+                "Rabbighfirlii warhamnii",
+                "Allaahu akbar kabiiraa"
+            ],
+            "jawaban": "Subhaana rabbiyal a'laa wa bihamdih",
+            "penjelasan": "Saat sujud kita memuji Allah Yang Maha Tinggi dengan Subhaana rabbiyal a'laa wa bihamdih."
+        },
+        {
+            "kategori": "Salat",
+            "pertanyaan": "Berapa jumlah anggota tubuh yang menempel di lantai saat sujud?",
+            "pilihan": [
+                "7 anggota tubuh",
+                "3 anggota tubuh",
+                "5 anggota tubuh",
+                "2 anggota tubuh"
+            ],
+            "jawaban": "7 anggota tubuh",
+            "penjelasan": "Tujuh anggota sujud: dahi & hidung, 2 telapak tangan, 2 lutut, dan 2 ujung jari kaki."
+        },
+        {
+            "kategori": "Salat",
+            "pertanyaan": "Salat fardu yang jumlahnya 2 rakaat adalah salat...",
+            "pilihan": [
+                "Subuh",
+                "Dzuhur",
+                "Ashar",
+                "Isya"
+            ],
+            "jawaban": "Subuh",
+            "penjelasan": "Salat Subuh dilaksanakan sebanyak 2 rakaat pada waktu fajar."
+        },
+        {
+            "kategori": "Salat",
+            "pertanyaan": "Gerakan penutup yang menandakan selesainya salat adalah...",
+            "pilihan": [
+                "Mengucapkan salam ke kanan dan kiri",
+                "Takbiratul Ihram",
+                "Rukuk",
+                "Membaca Al-Fatihah"
+            ],
+            "jawaban": "Mengucapkan salam ke kanan dan kiri",
+            "penjelasan": "Salat ditutup dengan menoleh ke kanan dan ke kiri sambil mengucapkan salam."
+        },
+        {
+            "kategori": "Dzikir",
+            "pertanyaan": "Apa arti dari bacaan dzikir 'Subhanallah'?",
+            "pilihan": [
+                "Mahasuci Allah",
+                "Segala puji bagi Allah",
+                "Allah Mahabesar",
+                "Tiada Tuhan selain Allah"
+            ],
+            "jawaban": "Mahasuci Allah",
+            "penjelasan": "Subhanallah artinya Mahasuci Allah dari segala kekurangan."
+        },
+        {
+            "kategori": "Dzikir",
+            "pertanyaan": "Kalimat dzikir yang diucapkan untuk bersyukur dan memuji Allah adalah...",
+            "pilihan": [
+                "Alhamdulillah",
+                "Subhanallah",
+                "Allahu Akbar",
+                "Laa ilaaha illallaah"
+            ],
+            "jawaban": "Alhamdulillah",
+            "penjelasan": "Alhamdulillah artinya segala puji bagi Allah."
+        },
+        {
+            "kategori": "Dzikir",
+            "pertanyaan": "Berapa kali anjuran membaca Subhanallah, Alhamdulillah, dan Allahu Akbar setelah salat fardu?",
+            "pilihan": [
+                "Masing-masing 33 kali",
+                "Masing-masing 5 kali",
+                "Masing-masing 10 kali",
+                "Masing-masing 100 kali"
+            ],
+            "jawaban": "Masing-masing 33 kali",
+            "penjelasan": "Dzikir setelah salat dibaca 33x Subhanallah, 33x Alhamdulillah, dan 33x Allahu Akbar."
+        },
+        {
+            "kategori": "Dzikir",
+            "pertanyaan": "Apa arti dari bacaan dzikir 'Allahu Akbar'?",
+            "pilihan": [
+                "Allah Mahabesar",
+                "Mahasuci Allah",
+                "Segala puji bagi Allah",
+                "Aku mohon ampun kepada Allah"
+            ],
+            "jawaban": "Allah Mahabesar",
+            "penjelasan": "Allahu Akbar menegaskan bahwa Allah Mahabesar atas segala sesuatu."
+        },
+        {
+            "kategori": "Surat Pendek",
+            "pertanyaan": "Surat Al-Fatihah terdiri dari berapa ayat?",
+            "pilihan": [
+                "7 ayat",
+                "5 ayat",
+                "4 ayat",
+                "6 ayat"
+            ],
+            "jawaban": "7 ayat",
+            "penjelasan": "Al-Fatihah artinya Pembukaan dan terdiri dari 7 ayat yang wajib dibaca dalam salat."
+        },
+        {
+            "kategori": "Surat Pendek",
+            "pertanyaan": "Surat yang menjelaskan tentang keesaan Allah (Qul huwallaahu ahad) adalah...",
+            "pilihan": [
+                "Al-Ikhlas",
+                "Al-Kautsar",
+                "Al-Asr",
+                "Al-Fil"
+            ],
+            "jawaban": "Al-Ikhlas",
+            "penjelasan": "Surat Al-Ikhlas menegaskan bahwa Allah Maha Esa dan tempat bergantung segala sesuatu."
+        },
+        {
+            "kategori": "Surat Pendek",
+            "pertanyaan": "Apa arti dari nama Surat 'Al-Falaq'?",
+            "pilihan": [
+                "Waktu Subuh",
+                "Manusia",
+                "Pertolongan",
+                "Demi Masa"
+            ],
+            "jawaban": "Waktu Subuh",
+            "penjelasan": "Al-Falaq berarti waktu subuh atau fajar yang menyingsing."
+        },
+        {
+            "kategori": "Surat Pendek",
+            "pertanyaan": "Surat yang menceritakan kisah pasukan bergajah yang dihancurkan burung Ababil adalah...",
+            "pilihan": [
+                "Al-Fil",
+                "Quraisy",
+                "Al-Ma'un",
+                "An-Nasr"
+            ],
+            "jawaban": "Al-Fil",
+            "penjelasan": "Al-Fil artinya gajah, menceritakan gagalnya pasukan Abrahah menyerang Ka'bah."
+        },
+        {
+            "kategori": "Surat Pendek",
+            "pertanyaan": "Surat apakah yang diawali dengan sumpah 'Wal-'ashr' (Demi masa)?",
+            "pilihan": [
+                "Al-Asr",
+                "Al-Kautsar",
+                "An-Nas",
+                "Al-Kafirun"
+            ],
+            "jawaban": "Al-Asr",
+            "penjelasan": "Surat Al-Asr mengingatkan kita agar memanfaatkan waktu dengan iman, amal saleh, dan saling menasihati."
+        },
+        {
+            "kategori": "Surat Pendek",
+            "pertanyaan": "Apa arti dari nama Surat 'Al-Kautsar'?",
+            "pilihan": [
+                "Nikmat yang Banyak",
+                "Pertolongan",
+                "Suku Quraisy",
+                "Gejolak Api"
+            ],
+            "jawaban": "Nikmat yang Banyak",
+            "penjelasan": "Al-Kautsar berarti nikmat yang banyak yang dianugerahkan Allah kepada Nabi Muhammad SAW."
+        },
+        {
+            "kategori": "Surat Pendek",
+            "pertanyaan": "Surat yang mengajarkan sikap toleransi beragama ('Lakum diinukum wa liya diin') adalah...",
+            "pilihan": [
+                "Al-Kafirun",
+                "Al-Lahab",
+                "Al-Falaq",
+                "Quraisy"
+            ],
+            "jawaban": "Al-Kafirun",
+            "penjelasan": "Ayat terakhir Surat Al-Kafirun berbunyi 'Untukmu agamamu dan untukku agamaku'."
+        },
+        {
+            "kategori": "Surat Pendek",
+            "pertanyaan": "Dalam Surat Al-Ma'un, orang yang mendustakan agama salah satunya adalah orang yang...",
+            "pilihan": [
+                "Menghardik anak yatim",
+                "Rajin bersedekah",
+                "Menjaga salatnya",
+                "Saling menasihati"
+            ],
+            "jawaban": "Menghardik anak yatim",
+            "penjelasan": "Surat Al-Ma'un mengajarkan kita untuk menyayangi anak yatim dan membantu fakir miskin."
+        }
+    ],
+    "misi_harian": [
+        {
+            "id": "misi_wudu",
+            "judul": "Pejuang Wudu Bersih",
+            "deskripsi": "Pelajari urutan wudu sampai selesai atau berwudu sebelum tidur.",
+            "bintang": 15,
+            "warna": "sky"
+        },
+        {
+            "id": "misi_dzikir",
+            "judul": "Tasbih 99 Kali",
+            "deskripsi": "Selesaikan 33x Subhanallah, 33x Alhamdulillah, dan 33x Allahu Akbar.",
+            "bintang": 20,
+            "warna": "emerald"
+        },
+        {
+            "id": "misi_surat",
+            "judul": "Hafiz Cilik Hari Ini",
+            "deskripsi": "Baca dan pahami arti minimal 1 Surat Pendek Pilihan.",
+            "bintang": 15,
+            "warna": "amber"
+        }
     ]
-   ]
-  ],
-  [
-   "🖐️",
-   "Cuci telapak tangan",
-   "Basuh kedua telapak tangan 3 kali."
-  ],
-  [
-   "👄",
-   "Berkumur",
-   "Berkumur 3 kali."
-  ],
-  [
-   "👃",
-   "Hirup air ke hidung",
-   "Hirup air ke hidung lalu keluarkan, 3 kali."
-  ],
-  [
-   "😊",
-   "Basuh wajah",
-   "Dari dahi sampai dagu, 3 kali."
-  ],
-  [
-   "💪",
-   "Basuh tangan",
-   "Tangan kanan lalu kiri sampai siku, 3 kali."
-  ],
-  [
-   "🧒",
-   "Usap kepala",
-   "Usap kepala, lalu telinga."
-  ],
-  [
-   "🦶",
-   "Basuh kaki",
-   "Kaki kanan lalu kiri sampai mata kaki, 3 kali."
-  ],
-  [
-   "🤲",
-   "Berdoa",
-   "Tertib dari awal sampai akhir, lalu berdoa setelah wudu.",
-   [
-    [
-     "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
-     "Asyhadu al laa ilaaha illallaahu wahdahu laa syariika lahu wa asyhadu anna muhammadan ‘abduhu wa rasuuluh",
-     "Aku bersaksi tidak ada tuhan selain Allah, tidak ada sekutu bagi-Nya, dan Muhammad adalah hamba dan utusan-Nya."
-    ]
-   ]
-  ]
- ],
- "salat": [
-  [
-   "🧍",
-   "Niat",
-   "Berniat dalam hati sesuai salat yang akan dikerjakan."
-  ],
-  [
-   "🙌",
-   "Takbiratul ihram",
-   "Angkat tangan sambil mengucap “Allahu Akbar”. Mulai salat.",
-   [
-    [
-     "اللَّهُ أَكْبَرُ",
-     "Allaahu akbar",
-     "Allah Maha Besar."
-    ]
-   ]
-  ],
-  [
-   "🧍",
-   "Berdiri membaca",
-   "Baca doa iftitah, Al-Fatihah, lalu surat pendek.",
-   [
-    [
-     "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
-     "Bismillaahir rahmaanir rahiim",
-     "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang."
-    ],
-    [
-     "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
-     "Alhamdu lillaahi rabbil ‘aalamiin",
-     "Segala puji bagi Allah, Tuhan semesta alam."
-    ],
-    [
-     "الرَّحْمَٰنِ الرَّحِيمِ",
-     "Ar-rahmaanir rahiim",
-     "Yang Maha Pengasih lagi Maha Penyayang."
-    ],
-    [
-     "مَالِكِ يَوْمِ الدِّينِ",
-     "Maaliki yaumid diin",
-     "Pemilik hari pembalasan."
-    ],
-    [
-     "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
-     "Iyyaaka na’budu wa iyyaaka nasta’iin",
-     "Hanya kepada-Mu kami menyembah dan hanya kepada-Mu kami memohon pertolongan."
-    ],
-    [
-     "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
-     "Ihdinash shiraathal mustaqiim",
-     "Tunjukilah kami jalan yang lurus."
-    ],
-    [
-     "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
-     "Shiraathal ladziina an’amta ‘alaihim ghairil maghdhuubi ‘alaihim wa ladh-dhaalliin",
-     "Jalan orang yang Engkau beri nikmat, bukan jalan mereka yang dimurkai dan bukan pula yang sesat."
-    ]
-   ]
-  ],
-  [
-   "🙇",
-   "Rukuk",
-   "Punggung lurus, baca “Subhana rabbiyal ‘azhim wa bihamdih”.",
-   [
-    [
-     "سُبْحَانَ رَبِّيَ الْعَظِيمِ وَبِحَمْدِهِ",
-     "Subhaana rabbiyal ‘azhiimi wa bihamdih",
-     "Maha Suci Tuhanku Yang Maha Agung dan dengan memuji-Nya."
-    ]
-   ]
-  ],
-  [
-   "🧍",
-   "I’tidal",
-   "Bangun berdiri, baca “Sami’allahu liman hamidah”.",
-   [
-    [
-     "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
-     "Sami’allaahu liman hamidah",
-     "Allah mendengar orang yang memuji-Nya."
-    ],
-    [
-     "رَبَّنَا لَكَ الْحَمْدُ",
-     "Rabbanaa lakal hamd",
-     "Ya Tuhan kami, bagi-Mu segala puji."
-    ]
-   ]
-  ],
-  [
-   "🧎",
-   "Sujud",
-   "Dahi, hidung, dua telapak tangan, lutut, dan jari kaki menyentuh lantai. Baca “Subhana rabbiyal a’la wa bihamdih”.",
-   [
-    [
-     "سُبْحَانَ رَبِّيَ الْأَعْلَى وَبِحَمْدِهِ",
-     "Subhaana rabbiyal a’laa wa bihamdih",
-     "Maha Suci Tuhanku Yang Maha Tinggi dan dengan memuji-Nya."
-    ]
-   ]
-  ],
-  [
-   "🪑",
-   "Duduk di antara dua sujud",
-   "Duduk tenang, baca “Rabbighfirli”, yang artinya “Ya Tuhanku, ampunilah aku”.",
-   [
-    [
-     "رَبِّ اغْفِرْ لِي وَارْحَمْنِي",
-     "Rabbighfir lii warhamnii",
-     "Ya Tuhanku, ampunilah aku dan rahmatilah aku."
-    ]
-   ]
-  ],
-  [
-   "🧎",
-   "Sujud kedua",
-   "Sujud lagi seperti yang pertama.",
-   [
-    [
-     "سُبْحَانَ رَبِّيَ الْأَعْلَى وَبِحَمْدِهِ",
-     "Subhaana rabbiyal a’laa wa bihamdih",
-     "Maha Suci Tuhanku Yang Maha Tinggi dan dengan memuji-Nya."
-    ]
-   ]
-  ],
-  [
-   "☝️",
-   "Tasyahud akhir",
-   "Duduk di rakaat terakhir, baca tasyahud dan selawat.",
-   [
-    [
-     "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ",
-     "At-tahiyyaatu lillaahi wash-shalawaatu wath-thayyibaat",
-     "Segala penghormatan, doa, dan kebaikan hanya milik Allah."
-    ],
-    [
-     "السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
-     "Assalaamu ‘alaika ayyuhan nabiyyu wa rahmatullaahi wa barakaatuh",
-     "Salam sejahtera untukmu, wahai Nabi, juga rahmat Allah dan berkah-Nya."
-    ],
-    [
-     "السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ",
-     "Assalaamu ‘alainaa wa ‘alaa ‘ibaadillaahish shaalihiin",
-     "Salam sejahtera untuk kami dan hamba-hamba Allah yang saleh."
-    ],
-    [
-     "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
-     "Asyhadu al laa ilaaha illallaah wa asyhadu anna muhammadan ‘abduhu wa rasuuluh",
-     "Aku bersaksi tidak ada tuhan selain Allah, dan Muhammad adalah hamba dan utusan-Nya."
-    ]
-   ]
-  ],
-  [
-   "👋",
-   "Salam",
-   "Menoleh ke kanan lalu ke kiri sambil mengucap salam. Salat selesai.",
-   [
-    [
-     "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
-     "Assalaamu ‘alaikum wa rahmatullaah",
-     "Semoga keselamatan dan rahmat Allah tercurah kepadamu."
-    ]
-   ]
-  ]
- ],
- "rakaat": [
-  [
-   "Subuh",
-   2
-  ],
-  [
-   "Zuhur",
-   4
-  ],
-  [
-   "Asar",
-   4
-  ],
-  [
-   "Magrib",
-   3
-  ],
-  [
-   "Isya",
-   4
-  ]
- ],
- "surah": [
-  {
-   "n": "Al-Ikhlas",
-   "no": 112,
-   "arti": "Ikhlas / Memurnikan",
-   "why": "Surat tentang keesaan Allah. Cocok jadi surat pertama yang dihafal.",
-   "dalil": "Rasulullah ﷺ menyebut Al-Ikhlas setara sepertiga Al-Qur’an (HR. Bukhari).",
-   "ay": [
-    [
-     "قُلْ هُوَ اللَّهُ أَحَدٌ",
-     "Katakanlah, Dialah Allah, Yang Maha Esa.",
-     "Qul huwallaahu ahad"
-    ],
-    [
-     "اللَّهُ الصَّمَدُ",
-     "Allah tempat meminta segala sesuatu.",
-     "Allaahush shamad"
-    ],
-    [
-     "لَمْ يَلِدْ وَلَمْ يُولَدْ",
-     "Dia tidak beranak dan tidak diperanakkan.",
-     "Lam yalid wa lam yuulad"
-    ],
-    [
-     "وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
-     "Tidak ada satu pun yang setara dengan-Nya.",
-     "Wa lam yakul lahuu kufuwan ahad"
-    ]
-   ]
-  },
-  {
-   "n": "Al-Falaq",
-   "no": 113,
-   "arti": "Waktu Subuh",
-   "why": "Doa meminta perlindungan kepada Allah dari keburukan.",
-   "dalil": "Rasulullah ﷺ membaca Al-Ikhlas, Al-Falaq, dan An-Nas sebelum tidur (HR. Bukhari).",
-   "ay": [
-    [
-     "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ",
-     "Katakanlah, aku berlindung kepada Tuhan yang menguasai subuh.",
-     "Qul a’uudzu birabbil falaq"
-    ],
-    [
-     "مِن شَرِّ مَا خَلَقَ",
-     "Dari kejahatan makhluk yang Dia ciptakan.",
-     "Min syarri maa khalaq"
-    ],
-    [
-     "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
-     "Dan dari kejahatan malam apabila telah gelap gulita.",
-     "Wa min syarri ghaasiqin idzaa waqab"
-    ],
-    [
-     "وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ",
-     "Dan dari kejahatan para penyihir yang meniup pada buhul-buhul.",
-     "Wa min syarrin naffaatsaati fil ‘uqad"
-    ],
-    [
-     "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
-     "Dan dari kejahatan orang yang dengki apabila ia dengki.",
-     "Wa min syarri haasidin idzaa hasad"
-    ]
-   ]
-  },
-  {
-   "n": "An-Nas",
-   "no": 114,
-   "arti": "Manusia",
-   "why": "Meminta perlindungan Allah dari bisikan yang mengajak berbuat buruk.",
-   "dalil": "Dibaca bersama Al-Ikhlas dan Al-Falaq sebelum tidur (HR. Bukhari).",
-   "ay": [
-    [
-     "قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
-     "Katakanlah, aku berlindung kepada Tuhan manusia.",
-     "Qul a’uudzu birabbin naas"
-    ],
-    [
-     "مَلِكِ النَّاسِ",
-     "Raja manusia.",
-     "Malikin naas"
-    ],
-    [
-     "إِلَٰهِ النَّاسِ",
-     "Sembahan manusia.",
-     "Ilaahin naas"
-    ],
-    [
-     "مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ",
-     "Dari kejahatan bisikan setan yang bersembunyi.",
-     "Min syarril waswaasil khannaas"
-    ],
-    [
-     "الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ",
-     "Yang membisikkan kejahatan ke dalam dada manusia.",
-     "Alladzii yuwaswisu fii shuduurin naas"
-    ],
-    [
-     "مِنَ الْجِنَّةِ وَالنَّاسِ",
-     "Dari golongan jin dan manusia.",
-     "Minal jinnati wan naas"
-    ]
-   ]
-  },
-  {
-   "n": "Al-Kautsar",
-   "no": 108,
-   "arti": "Nikmat yang banyak",
-   "why": "Surat terpendek. Mengingatkan kita untuk bersyukur dengan salat dan berbagi.",
-   "dalil": "Perintah salat dan berkurban ada pada ayat kedua.",
-   "ay": [
-    [
-     "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ",
-     "Sungguh, Kami telah memberimu nikmat yang banyak.",
-     "Innaa a’thainaakal kautsar"
-    ],
-    [
-     "فَصَلِّ لِرَبِّكَ وَانْحَرْ",
-     "Maka laksanakanlah salat karena Tuhanmu, dan berkurbanlah.",
-     "Fashalli lirabbika wanhar"
-    ],
-    [
-     "إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ",
-     "Sungguh, orang yang membencimu itulah yang terputus.",
-     "Inna syaani-aka huwal abtar"
-    ]
-   ]
-  },
-  {
-   "n": "Al-Asr",
-   "no": 103,
-   "arti": "Masa / Waktu",
-   "why": "Mengajarkan agar tidak menyia-nyiakan waktu: beriman, berbuat baik, saling menasihati.",
-   "dalil": "Surat ini mengingatkan pentingnya waktu dan amal saleh.",
-   "ay": [
-    [
-     "وَالْعَصْرِ",
-     "Demi masa.",
-     "Wal ‘ashr"
-    ],
-    [
-     "إِنَّ الْإِنسَانَ لَفِي خُسْرٍ",
-     "Sungguh, manusia benar-benar dalam kerugian.",
-     "Innal insaana lafii khusr"
-    ],
-    [
-     "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
-     "Kecuali orang yang beriman, beramal saleh, saling menasihati dalam kebenaran dan kesabaran.",
-     "Illal ladziina aamanuu wa ‘amilush shaalihaati wa tawaashau bil haqqi wa tawaashau bish shabr"
-    ]
-   ]
-  }
- ],
- "kuis": [
-  [
-   "Gerakan salat yang pertama adalah…",
-   [
-    "Takbiratul ihram",
-    "Sujud",
-    "Salam"
-   ],
-   0,
-   "Salat dimulai dengan takbiratul ihram: “Allahu Akbar”."
-  ],
-  [
-   "Salat Magrib berapa rakaat?",
-   [
-    "2",
-    "3",
-    "4"
-   ],
-   1,
-   "Subuh 2, Zuhur 4, Asar 4, Magrib 3, Isya 4."
-  ],
-  [
-   "Anggota wudu yang dibasuh setelah wajah adalah…",
-   [
-    "Kaki",
-    "Tangan sampai siku",
-    "Telinga"
-   ],
-   1,
-   "Urutannya: wajah, tangan sampai siku, kepala, lalu kaki."
-  ],
-  [
-   "Dzikir setelah salat: Subhanallah dibaca berapa kali?",
-   [
-    "10",
-    "33",
-    "100"
-   ],
-   1,
-   "Subhanallah, Alhamdulillah, dan Allahu Akbar masing-masing 33 kali."
-  ],
-  [
-   "Surat apa yang artinya “Manusia”?",
-   [
-    "Al-Falaq",
-    "An-Nas",
-    "Al-Asr"
-   ],
-   1,
-   "An-Nas berarti manusia."
-  ],
-  [
-   "Surat Al-Ikhlas mengajarkan tentang…",
-   [
-    "Waktu",
-    "Keesaan Allah",
-    "Hujan"
-   ],
-   1,
-   "Al-Ikhlas menegaskan Allah Maha Esa."
-  ],
-  [
-   "Surat terpendek di Juz Amma yang kita pelajari?",
-   [
-    "Al-Kautsar",
-    "An-Nas",
-    "Al-Falaq"
-   ],
-   0,
-   "Al-Kautsar hanya 3 ayat."
-  ]
- ],
- "dzikir": [
-  [
-   "سُبْحَانَ اللَّهِ",
-   "Subhanallah",
-   "Maha Suci Allah"
-  ],
-  [
-   "الْحَمْدُ لِلَّهِ",
-   "Alhamdulillah",
-   "Segala puji bagi Allah"
-  ],
-  [
-   "اللَّهُ أَكْبَرُ",
-   "Allahu Akbar",
-   "Allah Maha Besar"
-  ]
- ]
 }
