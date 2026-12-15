@@ -2,7 +2,7 @@
 $judulHalaman = 'Surat Pendek Pilihan — Teman Ibadah';
 require_once __DIR__ . '/includes/header.php';
 
-$data = ambilDataKonten();
+$data = ambilDataKonten();         
 $daftarSurat = $data['surat_pendek'] ?? [];
 ?>
 
